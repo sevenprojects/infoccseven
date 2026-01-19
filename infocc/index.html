@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=414, initial-scale=1.0">
+  <title>Limite do Cartão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header amarelo" id="header">
+    <div class="header-top">
+      <span class="back">‹</span>
+      <div class="card-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png">
+        <div>
+          <strong>Luiza Ouro Mastercard</strong>
+          <span id="finalCartao">•••• 6747</span>
+        </div>
+      </div>
+      <span class="wallet"></span>
+    </div>
+  </header>
+
+  <!-- CARD -->
+  <section class="card">
+    <h2>limite do cartão</h2>
+
+    <div class="limits">
+      <div>
+        <span class="dot black"></span>
+        <p>limite utilizado</p>
+        <strong id="utilizado">R$ 5.101,99</strong>
+      </div>
+
+      <div class="divider"></div>
+
+      <div>
+        <span class="dot green"></span>
+        <p>limite disponível</p>
+        <strong id="disponivel">R$ 12.958,01</strong>
+      </div>
+    </div>
+
+    <div class="progress">
+      <div class="used" id="barra"></div>
+    </div>
+
+    <div class="footer-card">
+      <div>
+        <p>limite total</p>
+        <strong id="total">R$ 18.060,00</strong>
+      </div>
+      <button class="bnt-aumentar">aumentar limite</button>
+    </div>
+  </section>
+
+  <!-- MENU INFERIOR -->
+  <div class="container-menubaixo" onclick="abrirPainel()">
+    <img src="barra.jpg">
+  </div>
+
+</div>
+
+<!-- PAINEL -->
+<div class="painel" id="painel">
+  <h3>Editar cartão</h3>
+
+  <label>Final do cartão</label>
+  <input id="inputFinal" value="6747">
+
+  <label>Limite total</label>
+  <input id="inputTotal" value="18060">
+
+  <label>Valor utilizado</label>
+  <input id="inputUsado" value="5101.99">
+
+  <label>Cor do header</label>
+  <select id="inputCor">
+    <option value="amarelo">Amarelo</option>
+    <option value="azul">Azul</option>
+    <option value="cinza">Cinza azulado</option>
+  </select>
+
+  <button onclick="salvar()">Salvar</button>
+  <button class="fechar" onclick="fecharPainel()">Fechar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
